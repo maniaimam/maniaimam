@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 # 💫 About Me:
-🤝 I’m a software Engineer.<br>🔭 I’m currently working on Frontend web dev with React JS and CSS<br>🌱 I’m currently learning Java for Backend Development<br>💬 Lets connect!<br>⚡ Follow me in my journey to become a Fullstack developer!
+🤝 I’m a software Engineer.<br>🔭 I’m currently working on Frontend web dev with React JS and TailwindCSS<br>🌱 I’m currently working with Python for Backend Development<br>💬 Lets connect!<br>⚡ Follow me in my journey as a Fullstack developer!
 
 
 ## 🌐 Socials:
@@ -23,4 +23,3 @@
 ---
 [![](https://visitcount.itsvg.in/api?id=maniaimam&icon=8&color=10)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
