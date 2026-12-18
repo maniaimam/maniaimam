@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 # 💫 About Me:
-🤝 I’m a software Engineer.<br>🔭 I’m currently working on Frontend web dev with React JS and TailwindCSS<br>🌱 I’m currently working with Python for Backend Development<br>💬 Lets connect!<br>⚡ Follow me in my journey as a Fullstack developer!
+🤝 I’m a software Engineer.<br>🔭 I’m currently working on Fullstack web application with React JS, Vite and TailwindCSS<br>🌱 I’m currently working with Python, NeonDB and FastAPI for Backend Development<br>💬 Lets connect!<br>⚡ Follow me in my journey as a Fullstack developer!
 
 
 ## 🌐 Socials:
